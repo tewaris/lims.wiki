@@ -1,6 +1,6 @@
 ## LIMS for [RCSIRM](https://bioinformatics.cesb.uky.edu/RCSIRM/WebHome) at Markey Cancer Center, University of Kentucky (UK), Lexington, Kentucky USA
 
-![LIMS.png](https://bitbucket.org/repo/ga5ogM/images/3313871286-LIMS.png)
+![LIMS.png](https://github.com/tewaris/lims/blob/main/Home-1.png)
 
 LIMS stands for **Laboratory Information Management System**. It is designed to keep track of the projects (internal, & external) at the resource center. Users will be internal to the lab with three levels of access: CLIENT, USER and ADMIN. 
 
