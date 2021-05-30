@@ -5,9 +5,9 @@
 LIMS stands for **Laboratory Information Management System**. It is designed to keep track of the projects (internal, & external) at the resource center. Users will be internal to the lab with three levels of access: CLIENT, USER and ADMIN. 
 
 ## LIMS Admin Guide
-1. [**Admin Login**](AdminLogin). Actions available under 'ADMIN' authorization.
-1. [**Remove Duplicate Entries**](Doc_2_Admin_2_Remove_Duplicates.md). Provides a step-wise instruction on removing duplicates for various entities.
-1. [**Accessing MySQL Database**](MySQLAccess). Provides instructions for common tasks done directly on the underlying MySQL server.
+1. [**Admin Login**](Admin-Login). Actions available under 'ADMIN' authorization.
+1. [**Remove Duplicate Entries**](Remove-Duplicate-Entries). Provides a step-wise instruction on removing duplicates for various entities.
+1. [**Accessing MySQL Database**](Accessing-MySQL-Database). Provides instructions for common tasks done directly on the underlying MySQL server.
 1. [**LIMS Repository**](https://bitbucket.org/tewaris/lims). Provides access to source code (with history) and documentation.
 For server logs, login to admin console on glassfish server, select admin server, and then "View Log Files".
 Make sure you select the most recent log file.
